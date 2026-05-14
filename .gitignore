@@ -1,0 +1,28 @@
+# Maven 输出
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# macOS
+.DS_Store
+
+# 系统文件
+Thumbs.db
+*.swp
+*.swo
+
+# 日志
+*.log
+
+# 提交脚本生成的 zip 包
+*-submit.zip
